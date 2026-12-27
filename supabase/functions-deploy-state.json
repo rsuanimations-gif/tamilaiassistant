@@ -1,0 +1,17 @@
+{
+  "projectId": "73971468",
+  "functions": {
+    "assistant": {
+      "hasChanged": false,
+      "hash": "f1176f4331cb60e85acdbd29b9ed6119ec164de2346696a1522c51ae5e8ac217"
+    },
+    "market-prices": {
+      "hasChanged": false,
+      "hash": "09413929458323192972da42df8543a96908818c46fa3387f901dea264abaa49"
+    },
+    "weather": {
+      "hasChanged": false,
+      "hash": "6db81fc3885bd22b83ed898063f1a671f5ea48d8477ac323d1678505af7ede88"
+    }
+  }
+}
